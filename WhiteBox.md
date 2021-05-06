@@ -1,0 +1,1 @@
+Once I had a general idea for my game I made a new unity project and began whiteboxing the level, testing out certain mechanics and how they synergized with my player character controller. 

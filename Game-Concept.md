@@ -6,3 +6,4 @@ I started out by sketching on a miro whiteboard and planning out some of my idea
 https://miro.com/app/board/o9J_lTa5XDI=/
 
 ![image](https://user-images.githubusercontent.com/72388492/117313272-a65a1a80-ae7d-11eb-8f93-13a284bfba3f.png)
+![image](https://user-images.githubusercontent.com/72388492/117313520-e0c3b780-ae7d-11eb-8238-2bc685aad65c.png)

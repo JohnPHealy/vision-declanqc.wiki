@@ -4,3 +4,5 @@ The game revolves around a few simple features related to the theme of vision, P
 
 I started out by sketching on a miro whiteboard and planning out some of my ideas.
 https://miro.com/app/board/o9J_lTa5XDI=/
+
+![image](https://user-images.githubusercontent.com/72388492/117313272-a65a1a80-ae7d-11eb-8f93-13a284bfba3f.png)
